@@ -1,5 +1,5 @@
 # Component/component.py
-Help on module component:
+```Help on module component:
 
 NAME
     component
@@ -114,9 +114,9 @@ FUNCTIONS
 DATA
     constants = None
     keyconfig = None
-
+```
 # Component/components.py
-Help on module components:
+```Help on module components:
 
 NAME
     components
@@ -569,3 +569,4 @@ FUNCTIONS
 DATA
     constants = None
     keyconfig = None
+```
