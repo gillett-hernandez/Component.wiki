@@ -7,4 +7,5 @@ While called Platformer, this repo was created more to be a parallel development
 The Interface and behavior of the code is described in [[Documentation|Documentation]].
 
 The latest Component/component.py and Component/components.py version is **[[v0.3.0|changelog#component]]**
+
 The latest Component/lfclone/lfclone.py is **[[v0.3.0|changelog#lfclone]]**, build **1054**
